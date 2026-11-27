@@ -1,0 +1,21 @@
+# Cloudflare Worker: prizeradar
+# Persistence: Durable Object (see src/store.ts) — the API token on this VM
+# has no KV permission, and the Cache API is per-colo (not coherent).
+# Cron runs the refresh every 6 hours. Static dashboard is served from ./public.
+name = "prizeradar"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[durable_objects]
+bindings = [{ name = "SNAPSHOT_STORE", class_name = "SnapshotStore" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["SnapshotStore"]
+
+[triggers]
+crons = ["0 */6 * * *"]

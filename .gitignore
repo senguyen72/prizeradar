@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+.dev.vars
+dist/
+*.log
+# NOTE: .kiro is deliberately NOT ignored — Kiroween rules disqualify
+# any repo that gitignores the .kiro directory.

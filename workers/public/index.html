@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrizeRadar — hunt prizes by expected value</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">🎃 <span>PrizeRadar</span></div>
+  <p class="tagline">Public hackathons &amp; bug bounties, ranked by expected value — not by hype.</p>
+</header>
+
+<main>
+  <section class="controls">
+    <input id="q" type="search" placeholder="Search title, organizer, tag…" aria-label="Search">
+    <select id="source" aria-label="Source filter">
+      <option value="">All sources</option>
+      <option value="devpost">Devpost</option>
+      <option value="hackerone">HackerOne</option>
+      <option value="intigriti">Intigriti</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="ev">Sort: EV score</option>
+      <option value="deadline">Sort: deadline</option>
+    </select>
+    <label class="check"><input type="checkbox" id="endingSoon"> Ending soon (≤ 7d)</label>
+    <label class="check"><input type="checkbox" id="newOnly"> New only</label>
+    <button id="refreshBtn" type="button">↻ Refresh now</button>
+  </section>
+
+  <section id="stats" class="stats">Loading…</section>
+
+  <section id="list" class="list">Loading opportunities…</section>
+</main>
+
+<footer>
+  <p id="meta">—</p>
+  <p>EV = prize ÷ participants ÷ difficulty, log-scaled 0–100. Participant counts marked “unknown” use a conservative estimate (500). Every row links to its public source page. Data is public only — no logins, no paid APIs. <a href="https://github.com/senguyen72/prizeradar">Source code (MIT)</a></p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
