@@ -4,7 +4,7 @@ import type { Env, Snapshot } from "./types";
  * Snapshot persistence via a Durable Object (SQLite-backed storage).
  *
  * Why not Workers KV: the Cloudflare API token available on this VM
- * (the Vulnari staging token) has Workers Scripts permission but NO
+ * has Workers Scripts permission but NO
  * KV Storage permission — `kv namespace create` and KV reads both fail
  * with Authentication error [10000].
  *
