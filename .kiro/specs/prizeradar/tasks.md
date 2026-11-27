@@ -29,12 +29,13 @@ Kiroween 2026 · deadline: submit before 2026-12-05 05:00 VN (2026-12-04 14:00 P
 - [x] Footer: last refresh, per-source freshness, stale warnings
 
 ## Phase 4 — Deploy + verify (30/11–01/12) — DONE EARLY 27/11
-- [x] Deployed to https://prizeradar.vulnari-staging.workers.dev (cron 6h, Durable Object snapshot)
-- [x] Verified live: POST /api/refresh → 20 opportunities; GET /api/stats consistent across requests
+- [x] Deployed to the live Worker URL (see README.md) (cron 6h, Durable Object snapshot)
+- [x] Verified live: POST /api/refresh → 26 opportunities; GET /api/stats consistent across requests (re-verified 27/11)
 - [ ] (Optional upgrade) KV persistence if Se creates a KV-capable token — Durable Object already works, not blocking
 
 ## Phase 5 — Demo + submission prep (02–03/12)
 - [ ] Demo video < 3 min (screen capture + TTS narration; Se approves) — record 02/12
+- [x] Demo script written (`docs/demo-script.md` — 2-min scene plan + English narration, 27/11)
 - [x] Write-up: "How Kiro was used" (`docs/how-kiro-was-used.md`)
 - [x] Devpost submission draft content (`SUBMISSION.md` — description, links, category Frankenstein; video link TBD)
 - [ ] Full rules checklist re-verified (public repo, LICENSE, /.kiro, app URL, video)

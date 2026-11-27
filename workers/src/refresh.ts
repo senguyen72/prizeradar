@@ -45,7 +45,7 @@ async function runSource(
  * Full refresh: fetch live sources, fall back to the seed list for any
  * source that fails, dedupe, diff against the stored snapshot (new items
  * get firstSeen = now), score, generate verdicts for new/changed rows,
- * and store the snapshot + meta in KV.
+ * and store the snapshot + meta in the Durable Object snapshot store.
  */
 export async function refresh(env: Env): Promise<Snapshot> {
   const now = new Date();

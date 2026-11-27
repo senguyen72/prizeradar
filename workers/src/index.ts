@@ -75,7 +75,8 @@ app.get("/api/stats", async (c) => {
 });
 
 // Manual refresh (cron also calls refresh()). No auth in v1 — the job is
-// idempotent and read-only against public sources; rate-limited by KV writes.
+// idempotent and read-only against public sources; rate-limited by
+// Durable Object writes.
 app.post("/api/refresh", async (c) => {
   const snap = await refresh(c.env);
   return c.json({ ok: true, generatedAt: snap.generatedAt, count: snap.opportunities.length });

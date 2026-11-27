@@ -10,7 +10,7 @@ opportunity is worth their time.
 > **EV = prize ÷ participants ÷ difficulty**, log-scaled to 0–100.
 > A $15,000 prize with 41 entrants beats a $30,000 prize with 19,678.
 
-Live demo: *(URL after deploy — `wrangler deploy`)*
+Live demo: https://prizeradar.vulnari-staging.workers.dev
 
 ## What it does
 
