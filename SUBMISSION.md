@@ -1,7 +1,8 @@
 # PrizeRadar — Devpost submission (Kiroween 2026, Frankenstein)
 
-**DO NOT SUBMIT YET — Se clicks Submit on Devpost before 05:00 05/12 VN.
-Demo video (YouTube public, 1:33): https://youtu.be/I1AX49JedFE**
+**SUBMITTED 02/12 ~14:06 VN — https://devpost.com/software/prizeradar
+(submission 1330378, Frankenstein; video YouTube public 1:33:
+https://youtu.be/I1AX49JedFE). Editable until the deadline 05:00 05/12 VN.**
 
 ## Project name
 PrizeRadar
