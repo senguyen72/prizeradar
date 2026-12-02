@@ -1,7 +1,7 @@
 # PrizeRadar — Devpost submission (Kiroween 2026, Frankenstein)
 
 **DO NOT SUBMIT YET — Se clicks Submit on Devpost before 05:00 05/12 VN.
-Demo video link is TBD (script ready in `docs/demo-script.md`, record 02/12).**
+Demo video (YouTube public, 1:33): https://youtu.be/I1AX49JedFE**
 
 ## Project name
 PrizeRadar
@@ -77,7 +77,7 @@ number — expected value — computed honestly from public data.
 ## Links
 - App (live): https://prizeradar.vulnari-staging.workers.dev
 - Source (public, MIT): https://github.com/senguyen72/prizeradar
-- Demo video (< 3 min, YouTube public): TBD — recorded 02/12 (script: `docs/demo-script.md`)
+- Demo video (< 3 min, YouTube public): https://youtu.be/I1AX49JedFE — uploaded + published 02/12
 
 ## Category
 Frankenstein
