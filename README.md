@@ -8,7 +8,7 @@ ranked by **expected value**, so a solo hunter can see at a glance which
 opportunity is worth their time.
 
 > **EV = prize ÷ participants ÷ difficulty**, log-scaled to 0–100.
-> A $15,000 prize with 41 entrants beats a $30,000 prize with 19,678.
+> A $15,000 prize with 41 entrants beats a $100,000 prize with 22,704.
 
 Live demo: https://prizeradar.vulnari-staging.workers.dev
 

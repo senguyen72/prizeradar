@@ -97,6 +97,32 @@ description. Built with Kiro."
 - [ ] Record each scene as a separate take; assemble in order; captions on.
 - [ ] TTS voice: neutral English, steady pace; re-record any line that
       runs past its scene's time box.
+- [x] Narration audio rendered 02/12 (Helio voice) in `audio/`: 6 files,
+      total 1:31 — S1 12.4s (box 10s, let the scroll run a touch longer),
+      S2 19.7s, S3 15.6s, S4 18.6s, S5 13.0s, S6 12.0s.
 - [ ] Final cut < 3:00 (target 2:00). Export 1080p, upload to YouTube as
       Public, paste the link into `SUBMISSION.md` and the Devpost form.
 - [ ] Se approves the cut before upload.
+
+## As recorded 02/12 (VM browser, not Se's Chrome)
+
+Final: `prizeradar-demo-2026-12-02.mp4` — 1:33, 1920×1080, narration +
+burned-in captions (sidecar `video-build/captions.srt`, 24 cues). Build
+files in `video-build/` (record.js, assemble.py, clips/, recon/, verify/).
+
+Deviations from the script above (all live-verified, nothing fabricated):
+- **S2 has no Devpost tab.** devpost.com is unreachable from the VM's
+  browsers (bot-check block; curl returns 200 but Chrome/Firefox hang).
+  S2 is dashboard-only (Zyrelyx #1 → scroll → Kiroween #21) and the
+  narration was re-rendered as `audio/scene2-problem-v3.mp3` with live
+  numbers (Kiroween $100,000, ~22,700 entrants, rank 21). The original
+  `scene2-problem.mp3` ("page six" line) is kept untouched.
+- S3 close-up zoom (Ctrl++) did not take effect; card shown at 100%,
+  fully legible, EV-badge tooltip visible.
+- S4 filter order adjusted: search "bounty" + Intigriti + ending-soon
+  returns 0 rows (Intigriti publishes no deadlines), so search/source
+  are cleared before the ending-soon check; all five actions still happen.
+- 24 opportunities at record time (was 25 at 09:09) — live data changed
+  between refreshes; Kiroween's live figures ($100k / ~22.7k entrants,
+  rank 21) are now the ones in SUBMISSION.md + README.md too (synced
+  02/12 ~13:56 to match the video).

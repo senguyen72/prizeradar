@@ -13,9 +13,9 @@ Public hackathons & bug bounties, ranked by expected value — not by hype.
 
 **The problem.** Every week, thousands of hackathons and bug bounties promise
 solo builders money. The lists that rank them are sorted by prize size or
-recency — hype, not math. A $30,000 prize with 19,678 entrants looks bigger
+recency — hype, not math. A $100,000 prize with 22,704 entrants looks bigger
 than a $15,000 prize with 41 entrants, and the smaller, better bet gets
-buried on page six.
+buried at rank 21.
 
 **What PrizeRadar does.** It is a self-updating prize-hunting agent. Every
 six hours it fetches public money opportunities — open hackathons from
@@ -25,7 +25,7 @@ ranks them by one formula:
 **EV = prize ÷ participants ÷ difficulty**, log-scaled to 0–100.
 
 That formula is the whole product: Zyrelyx ($15,000, 41 entrants) scores EV
-100 and ranks #1; Kiroween ($30,000, 19,678 entrants) ranks far below it —
+100 and ranks #1; Kiroween ($100,000, 22,704 entrants) ranks #21, far below it —
 and the dashboard shows the math on every card instead of asking you to
 trust it.
 
